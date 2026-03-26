@@ -1,0 +1,5 @@
+Dataset/*/images/
+Dataset/*/masks/
+ckpt/*/*/predicted_masks/
+ckpt/*/*.pth
+SD-VAE-weights/
