@@ -1,0 +1,20 @@
+----------------- Options ---------------
+                    phase: train                         
+         pickle_file_path: ./Dataset/busi/busi_train_test_names.pkl
+            snapshot_path: ./ckpt/202604061644           
+                   epochs: 25                            
+                     GPUs: [0]                           
+              num_workers: 8                             
+               batch_size: 2                             
+                save_freq: 25                            
+                     seed: 2333                          
+               in_channel: 4                             
+             out_channels: 4                             
+           num_res_blocks: 2                             
+                       ch: 32                            
+                  ch_mult: [1, 2, 4, 4]                  
+                       lr: 0.002                         
+                    w_rec: 1                             
+                   w_dice: 1                             
+                 log_path: ./ckpt/202604061644/logs      
+----------------- End -------------------
